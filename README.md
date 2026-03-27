@@ -1,1 +1,3 @@
 # install-project-dependencies
+# install all of
+...
